@@ -1,0 +1,5 @@
+interface:
+  display_name: "MediaPipe Movement Quality"
+  short_description: "Build and debug high-quality MediaPipe movement apps"
+  default_prompt: "Use this skill to review or improve a MediaPipe movement-analysis app while preserving event semantics, cautious biomechanics wording, reliable overlays, and dashboard validation."
+  brand_color: "#2F6FED"
